@@ -93,3 +93,16 @@ output:
 ]
 ```
 
+### สมัครเข้าร่วมแข่ง
+POST /User/id/Match/new
+
+output:
+```
+[
+    {
+        "participate registered"
+    }
+
+]
+```
+

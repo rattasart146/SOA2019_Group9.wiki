@@ -1,4 +1,4 @@
-# Service Flow
+#  Service Flow
 ![](https://i.imgur.com/nMNgYfP.png)
 ![](https://i.imgur.com/4PC83nx.png)
 
@@ -25,7 +25,6 @@ output:
         "location": "Nakhon Ratchasima",
         "status": "registering"
     },
-
 ]
 ```
 
@@ -48,7 +47,6 @@ output:
     {
         "id": "f63a6550-32ba-11e9-b210-d663bd873d93"
     },
-
 ]
 ```
 
@@ -63,6 +61,5 @@ output:
     {
         "Match Created"
     }
-
 ]
 ```
